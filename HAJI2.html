@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Fiqih Interaktif - Haji & Umrah</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --hijau-islami: #198754;
+            --bg-light: #f5f7fa;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-light);
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar Custom */
+        .navbar {
+            background-color: white !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .navbar-brand, .nav-link {
+            color: var(--hijau-islami) !important;
+            font-weight: 600;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(25, 135, 84, 0.7), rgba(25, 135, 84, 0.7)), 
+                        url('https://images.unsplash.com/photo-1565035010268-a3816f98589a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* Section Title */
+        .section-title {
+            color: var(--hijau-islami);
+            font-weight: 700;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            width: 50px;
+            height: 4px;
+            background: var(--hijau-islami);
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Card Styling */
+        .card-materi {
+            border: none;
+            border-radius: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            overflow: hidden;
+            height: 100%;
+        }
+        .card-materi:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(25, 135, 84, 0.15);
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /* Quiz Styling */
+        #quiz-card {
+            background: white;
+            border-radius: 25px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+        }
+        .btn-check:checked + .btn-outline-success {
+            background-color: var(--hijau-islami);
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: white;
+            padding: 2rem 0;
+            border-top: 5px solid var(--hijau-islami);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-mosque me-2"></i> FIQIH VII</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#materi">Materi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kuis">Kuis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Belajar Fiqih dengan Menyenangkan</h1>
+            <p class="lead fs-3 mb-4">Topik: Haji dan Umrah – Kelas VII MTs</p>
+            <a href="#materi" class="btn btn-warning btn-lg px-5 py-3 rounded-pill fw-bold shadow">Mulai Belajar <i class="fas fa-book-open ms-2"></i></a>
+        </div>
+    </header>
+
+    <section id="materi" class="container py-5">
+        <div class="text-center">
+            <h2 class="section-title">Materi Pembelajaran</h2>
+        </div>
+        <div class="row g-4 mt-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card card-materi">
+                    <img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?q=80&w=600" class="card-img-top" alt="Ka'bah">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-success">Syarat Wajib Haji</h5>
+                        <p class="card-text small text-muted">Islam, Baligh, Berakal, Merdeka, dan Istitha’ah (Mampu).</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card card-materi">
+                    <img src="https://images.unsplash.com/photo-1551041777-ed0763a1d685?q=80&w=600" class="card-img-top" alt="Masjid Nabawi">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-success">Rukun Haji</h5>
+                        <p class="card-text small text-muted">Ihram, Wukuf di Arafah, Tawaf Ifadhah, Sa'i, Tahallul, Tertib.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card card-materi">
+                    <img src="https://images.unsplash.com/photo-1565035010268-a3816f98589a?q=80&w=600" class="card-img-top" alt="Tawaf">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-success">Syarat Wajib Umrah</h5>
+                        <p class="card-text small text-muted">Sama dengan syarat haji: Islam, Baligh, Berakal, Merdeka, Mampu.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card card-materi">
+                    <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=600" class="card-img-top" alt="Masjidil Haram">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-success">Rukun Umrah</h5>
+                        <p class="card-text small text-muted">Ihram, Tawaf, Sa'i, Tahallul, Tertib (Tanpa Wukuf).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kuis" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Kuis Interaktif</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div id="quiz-card">
+                        <div id="quiz-body">
+                            <h4 id="question-text" class="mb-4">Pertanyaan akan muncul di sini?</h4>
+                            <div id="options-container" class="d-grid gap-2 mb-4">
+                                </div>
+                            <button id="next-btn" class="btn btn-success btn-lg w-100 rounded-pill d-none">Pertanyaan Berikutnya <i class="fas fa-chevron-right ms-2"></i></button>
+                        </div>
+                        <div id="result-container" class="text-center d-none">
+                            <h2 class="fw-bold mb-3">Kuis Selesai!</h2>
+                            <p class="fs-4">Skor Akhir Anda:</p>
+                            <h1 id="score-display" class="display-1 fw-bold text-success">0</h1>
+                            <button onclick="location.reload()" class="btn btn-outline-success mt-4 px-5 rounded-pill">Ulangi Kuis</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center">
+                <img src="https://ui-avatars.com/api/?name=Amin+Nuha&size=200&background=198754&color=fff" class="rounded-circle shadow mb-4" alt="Penyusun">
+            </div>
+            <div class="col-md-6">
+                <h2 class="text-success fw-bold">Tentang Media Ini</h2>
+                <p class="text-muted">Media pembelajaran ini dirancang khusus untuk siswa kelas VII MTs guna memahami konsep Thaharah serta syarat dan rukun Haji & Umrah secara interaktif dan menyenangkan.</p>
+                <div class="p-3 border-start border-success border-4 bg-light">
+                    <p class="mb-0 fw-bold">Penyusun:</p>
+                    <p class="mb-0 text-success fs-5 fw-bold">Amin Nuha</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center mt-5">
+        <div class="container">
+            <p class="mb-0 text-muted">© 2025 Media Fiqih Interaktif | Belajar dengan Hati 💫</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const quizData = [
+            {
+                q: "Apa yang membedakan rukun Haji dengan rukun Umrah?",
+                options: ["Tawaf", "Wukuf di Arafah", "Sa'i", "Tahallul"],
+                ans: 1
+            },
+            {
+                q: "Manakah yang merupakan salah satu syarat wajib haji?",
+                options: ["Wukuf", "Istitha’ah (Mampu)", "Tawaf Wadak", "Mencukur Rambut"],
+                ans: 1
+            },
+            {
+                q: "Melakukan rukun haji sesuai urutan disebut...",
+                options: ["Ihram", "Tahallul", "Tertib", "Mabrur"],
+                ans: 2
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+
+        const qText = document.getElementById('question-text');
+        const optCont = document.getElementById('options-container');
+        const nextBtn = document.getElementById('next-btn');
+        const quizBody = document.getElementById('quiz-body');
+        const resultCont = document.getElementById('result-container');
+        const scoreDisp = document.getElementById('score-display');
+
+        function loadQuestion() {
+            const current = quizData[currentQuestion];
+            qText.innerText = current.q;
+            optCont.innerHTML = '';
+            nextBtn.classList.add('d-none');
+
+            current.options.forEach((opt, i) => {
+                const btn = document.createElement('button');
+                btn.innerText = opt;
+                btn.className = "btn btn-outline-success text-start py-3 px-4 rounded-3";
+                btn.onclick = () => selectOption(i);
+                optCont.appendChild(btn);
+            });
+        }
+
+        function selectOption(idx) {
+            const correct = quizData[currentQuestion].ans;
+            if(idx === correct) score += 33.3; // Simple scoring
+            
+            // Disable all buttons and show next
+            const buttons = optCont.getElementsByTagName('button');
+            for(let b of buttons) b.disabled = true;
+            
+            buttons[idx].classList.replace('btn-outline-success', idx === correct ? 'btn-success' : 'btn-danger');
+            if(idx !== correct) buttons[correct].classList.replace('btn-outline-success', 'btn-success');
+            
+            nextBtn.classList.remove('d-none');
+        }
+
+        nextBtn.onclick = () => {
+            currentQuestion++;
+            if(currentQuestion < quizData.length) {
+                loadQuestion();
+            } else {
+                quizBody.classList.add('d-none');
+                resultCont.classList.remove('d-none');
+                scoreDisp.innerText = Math.round(score > 90 ? 100 : score);
+            }
+        };
+
+        loadQuestion();
+    </script>
+</body>
+</html>
